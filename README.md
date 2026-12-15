@@ -37,7 +37,7 @@ Backend engineer who likes building things from scratch — from microservices a
 ## What I'm Working On
 
 - **Backend engineering** — Distributed systems, microservices, and message-driven architectures
-- **Go & TypeScript** — My daily drivers for building scalable services
+- **Go & Rust** — My daily drivers for building scalable services
 - **AI workflows** — Exploring how AI tools reshape development velocity
 - **Always learning** — `while (alive) { study++ }`
 
