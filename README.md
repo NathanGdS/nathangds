@@ -24,14 +24,15 @@ Backend engineer who likes building things from scratch — from microservices a
 ## Projects
 
 - 🥔 **[Mash Potato](https://github.com/NathanGdS/mash-potato)** — Lightweight, native desktop API client - no Login, no Subscriptions and Open Source 🙂
-- 🏦 **[Transaction Hub](https://github.com/NathanGdS/transaction-hub)** — Microservices-based transaction processing system with Go, Kafka, and PostgreSQL
+- 📸 **[nahshot](https://github.com/NathanGdS/nahshot)** — Lightweight screenshot tool for Windows (~23 MB idle) with native capture overlay and an organized, searchable gallery. Built with Rust & Tauri v2
 - <img src="https://raw.githubusercontent.com/NathanGdS/easy-index/master/src/assets/bitcoin.png" width="16" alt="BTC"> **[Easy Index](https://github.com/NathanGdS/easy-index)** — Bitcoin market awareness in your system tray with Fear & Greed Index and Mayer Multiple alerts
+- 📝 **[SweetPad](https://github.com/NathanGdS/sweetpad)** — Fast, minimal desktop notepad built with Rust & GPUI (~200ms startup, auto-save, encrypted notes & theme plugins)
+- 🏦 **[Transaction Hub](https://github.com/NathanGdS/transaction-hub)** — Microservices-based transaction processing system with Go, Kafka, and PostgreSQL
 - 🤖 **[Hyked Claude Marketplace](https://github.com/NathanGdS/hyked-claude-marketplace)** — Plugin system for Claude Code with Spec-Driven Development
 - 📬 **[NestJS Inbox](https://github.com/NathanGdS/nestjs-inbox)** — Inbox pattern implementation on a NestJS clustered app
 - 🪽 **[Altair](https://github.com/NathanGdS/altair)** — Tiny queue webhook-like made in Go 🚧 *in construction*
 - 🔧 **[Potato Framework](https://github.com/NathanGdS/potato-framework)** — Simple Node.Js HTTP framework
 - 🐳 **[Docker Monitor](https://github.com/NathanGdS/docker-monitor)** — CLI to monitor running Docker containers with CPU/memory stats 🚧 *in construction*
-- ✂️ **[URL Shortener](https://github.com/NathanGdS/url_shortener)** — URL shortener POC in Go
 
 ## What I'm Working On
 
